@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenClaw 技术架构解析 · Robert 的报告集合</title>
+  <meta name="description" content="拆解 OpenClaw 的核心架构、执行回路与值得借鉴的机制设计。">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">R</span>
+        <span class="brand-copy">
+          <strong>Robert 的报告集合</strong>
+          <span>关于 AI、产品与行业变化的持续研究。</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="../../" class="">首页</a><a href="../../reports/" class="">报告</a><a href="../../topics/" class="">专题</a><a href="../../archive/" class="">归档</a><a href="../../about/" class="">关于</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+<article class="article-wrap">
+  <section class="article-shell">
+    <header class="article-head">
+      <div class="meta-row">
+        <span class="kicker">产品拆解</span>
+        <span class="meta-pill">Agent 与智能体</span>
+        <span class="meta-pill">2026年3月23日</span>
+        <span class="meta-pill">8 min</span>
+      </div>
+      <h1>OpenClaw 技术架构解析</h1>
+      <p class="article-summary">拆解 OpenClaw 的核心架构、执行回路与值得借鉴的机制设计。</p>
+      <div class="meta-row"><span class="tag">Agent</span><span class="tag">OpenClaw</span><span class="tag">技术架构</span></div>
+    </header>
+    <div class="article-body"><h2>为什么值得看</h2>
+<p>OpenClaw 的价值不只在于“能不能做任务”，而在于它把 <strong>规划、执行、环境反馈、纠错</strong> 做成了一个相对完整的运行闭环。对任何想做 Agent 产品的人来说，这类系统级设计比单点模型能力更值得研究。</p>
+<h2>核心判断</h2>
+<ul><li>好的 Agent，不是单次回答更聪明，而是 <strong>多步执行更稳定</strong>。</li><li>真正的产品壁垒，经常来自 <strong>状态管理、工具调用和失败恢复机制</strong>。</li><li>OpenClaw 的启发在于：它更像一个执行系统，而不是一个会聊天的模型壳。</li></ul>
+<h2>结构拆解</h2>
+<h3>1. 任务理解层</h3>
+<p>系统先把用户目标翻译为可执行问题，而不是直接进入动作阶段。这个层负责提炼任务目标、边界条件和完成标准。</p>
+<h3>2. 规划层</h3>
+<p>规划层不追求一步到位，而是把大任务分解成连续可检查的小步骤。这样做的意义是：</p>
+<ul><li>每一步都有更明确的工具需求</li><li>更方便检查错误来源</li><li>更适合后续回滚和补救</li></ul>
+<h3>3. 执行层</h3>
+<p>执行层连接真实工具与环境反馈。真正重要的不是“有没有工具调用”，而是：</p>
+<ul><li>工具输入是否结构化</li><li>工具输出是否可再利用</li><li>失败后是否能重试或换路</li></ul>
+<h3>4. 反思与修正层</h3>
+<p>很多 Agent 系统卡在这里：前面都能跑，最后不稳定。反思层的价值在于识别：</p>
+<blockquote>当前结果是任务本身有歧义，还是步骤执行失败。</blockquote>
+<p>一旦能区分这两种错误，系统的可恢复性会大幅提升。</p>
+<h2>对产品设计的启发</h2>
+<h3>执行状态必须可见</h3>
+<p>如果用户看不见系统现在处于什么阶段，就很难建立信任。一个成熟的 Agent 产品，应该让用户知道：</p>
+<ul><li>正在理解任务</li><li>正在调用什么能力</li><li>卡在了哪里</li><li>接下来准备怎么处理</li></ul>
+<h3>不要把“自动化”理解成“完全隐藏过程”</h3>
+<p>复杂任务的关键不是全部自动，而是让自动化流程 <strong>可观察、可纠偏、可接管</strong>。</p>
+<h2>结论</h2>
+<p>OpenClaw 值得借鉴的重点，不是某一个炫技功能，而是它试图把 Agent 做成一个 <strong>面向真实执行的系统工程</strong>。这对未来的 AI 产品设计非常重要。</p></div>
+  </section>
+  <aside class="article-aside">
+    <section class="side-card">
+      <h4>报告信息</h4>
+      <ul>
+        <li>发布时间：2026年3月23日</li>
+        <li>最后更新：2026年3月23日</li>
+        <li>专题：Agent 与智能体</li>
+        <li>阅读时长：8 min</li>
+      </ul>
+    </section>
+    <section class="side-card">
+      <h4>延伸阅读</h4>
+      <ul>
+        <li>后续会继续补充。</li>
+      </ul>
+    </section>
+  </aside>
+</article></main>
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <div>Robert 的报告集合 · 关于 AI、产品与行业变化的持续研究。</div>
+      <div>内容以研究归档为主，当前版本为 MVP。</div>
+    </div>
+  </footer>
+</body>
+</html>

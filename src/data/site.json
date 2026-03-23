@@ -1,0 +1,14 @@
+{
+  "name": "Robert 的报告集合",
+  "tagline": "关于 AI、产品与行业变化的持续研究。",
+  "description": "一个聚焦 AI、产品策略与工具趋势的个人研究报告站。",
+  "author": "Robert",
+  "basePath": "",
+  "nav": [
+    { "label": "首页", "href": "/" },
+    { "label": "报告", "href": "/reports/" },
+    { "label": "专题", "href": "/topics/" },
+    { "label": "归档", "href": "/archive/" },
+    { "label": "关于", "href": "/about/" }
+  ]
+}

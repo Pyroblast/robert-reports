@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Code 写 macOS 原生 App：三条实现路径比较 · Robert 的报告集合</title>
+  <meta name="description" content="从演示速度、真实感与打包交付三个维度，比较用 Claude Code 生成 macOS 应用的可行路径。">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">R</span>
+        <span class="brand-copy">
+          <strong>Robert 的报告集合</strong>
+          <span>关于 AI、产品与行业变化的持续研究。</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="../../" class="">首页</a><a href="../../reports/" class="">报告</a><a href="../../topics/" class="">专题</a><a href="../../archive/" class="">归档</a><a href="../../about/" class="">关于</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+<article class="article-wrap">
+  <section class="article-shell">
+    <header class="article-head">
+      <div class="meta-row">
+        <span class="kicker">产品拆解</span>
+        <span class="meta-pill">AI Coding 工具</span>
+        <span class="meta-pill">2026年3月21日</span>
+        <span class="meta-pill">6 min</span>
+      </div>
+      <h1>Claude Code 写 macOS 原生 App：三条实现路径比较</h1>
+      <p class="article-summary">从演示速度、真实感与打包交付三个维度，比较用 Claude Code 生成 macOS 应用的可行路径。</p>
+      <div class="meta-row"><span class="tag">Claude Code</span><span class="tag">macOS</span><span class="tag">原型</span></div>
+    </header>
+    <div class="article-body"><h2>为什么这是个典型问题</h2>
+<p>很多人希望 AI 直接帮自己做出一个“像真的一样”的 macOS 应用，并且最好能本地安装演示。这个目标里其实包含了三个不同层次的问题：</p>
+<ul><li>能不能快速做出界面</li><li>能不能有原生系统感</li><li>能不能产出可安装的包</li></ul>
+<h2>三条常见路径</h2>
+<h3>1. Web 壳路径</h3>
+<p>优点是开发快、生成速度快、跨平台。但缺点也很明显：系统原生感弱，很多交互只是“像 App”。</p>
+<h3>2. Electron 路径</h3>
+<p>优点是生态成熟，打包相对容易，适合做桌面端 demo。缺点是体积更大，而且原生质感仍然有限。</p>
+<h3>3. SwiftUI 原生路径</h3>
+<p>这是最像真正 macOS App 的方式。优点是界面、菜单、窗口、交互都更贴近系统；缺点是生成难度更高，调试门槛也更高。</p>
+<h2>如果目标是“本地安装演示”</h2>
+<p>我的判断是：</p>
+<ul><li>要追求最快完成，用 Web 壳或 Electron</li><li>要追求最像真实 macOS 产品，用 SwiftUI</li></ul>
+<p>如果演示对象对“看起来像真正 Mac App”非常敏感，SwiftUI 的价值会非常高。</p>
+<h2>对 AI coding 工具的启发</h2>
+<p>AI 工具在桌面端原型场景里，最重要的不是一次写出所有代码，而是帮助用户快速走完：</p>
+<ul><li>架构选型</li><li>首版项目骨架</li><li>关键页面实现</li><li>打包与演示链路</li></ul>
+<h2>结论</h2>
+<p>Claude Code 这类工具真正适合的，不只是“生成代码”，而是帮助用户更快完成 <strong>从想法到可运行演示</strong> 的路径选择。</p></div>
+  </section>
+  <aside class="article-aside">
+    <section class="side-card">
+      <h4>报告信息</h4>
+      <ul>
+        <li>发布时间：2026年3月21日</li>
+        <li>最后更新：2026年3月23日</li>
+        <li>专题：AI Coding 工具</li>
+        <li>阅读时长：6 min</li>
+      </ul>
+    </section>
+    <section class="side-card">
+      <h4>延伸阅读</h4>
+      <ul>
+        <li>后续会继续补充。</li>
+      </ul>
+    </section>
+  </aside>
+</article></main>
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <div>Robert 的报告集合 · 关于 AI、产品与行业变化的持续研究。</div>
+      <div>内容以研究归档为主，当前版本为 MVP。</div>
+    </div>
+  </footer>
+</body>
+</html>
