@@ -1,7 +1,7 @@
 ---
-title: "Claude Code 写 macOS 原生 App：三条实现路径比较"
+title: "Claude Code 做 macOS App：三条更现实的实现路径"
 slug: "claude-code-macos-paths"
-summary: "从演示速度、真实感与打包交付三个维度，比较用 Claude Code 生成 macOS 应用的可行路径。"
+summary: "围绕演示速度、原生感和可交付性，比较用 Claude Code 做 macOS App 的三种路径。"
 publishedAt: "2026-03-21"
 updatedAt: "2026-03-23"
 tags: ["Claude Code", "macOS", "原型"]

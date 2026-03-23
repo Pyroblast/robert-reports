@@ -1,7 +1,7 @@
 ---
-title: "为什么 Quora 做出了 Poe，却没有做出 AI 版 Quora？"
+title: "Quora 为什么做出了 Poe，而不是 AI 问答社区"
 slug: "quora-poe-vs-ai-quora"
-summary: "从产品结构与用户心智出发，理解 Quora 为什么更适合长出 Poe，而不是 AI 版问答社区。"
+summary: "从价值链和用户心智出发，理解 Quora 为什么更自然地长出了 Poe，而不是 AI 问答社区。"
 publishedAt: "2026-03-22"
 updatedAt: "2026-03-23"
 tags: ["Quora", "Poe", "AI 产品"]

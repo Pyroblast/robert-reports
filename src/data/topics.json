@@ -2,21 +2,21 @@
   {
     "slug": "agent",
     "name": "Agent 与智能体",
-    "description": "围绕 Agent 架构、执行链路与 AI Native 产品形态的持续研究。"
+    "description": "围绕 Agent 架构、执行系统与 AI Native 交互方式的持续研究。"
   },
   {
     "slug": "fintech-ai",
     "name": "Fintech × AI",
-    "description": "关于支付、钱包、服务闭环与 AI 赋能金融场景的观察。"
+    "description": "关注支付、钱包与金融服务如何被 AI 重新组织。"
   },
   {
     "slug": "ai-products",
     "name": "AI 产品策略",
-    "description": "拆解 AI 原生产品的结构、路径选择与市场机会。"
+    "description": "拆解 AI 原生产品的结构选择、发布方式与增长路径。"
   },
   {
     "slug": "coding-tools",
     "name": "AI Coding 工具",
-    "description": "关注 coding agent、开发工作流与本地可运行原型的实践。"
+    "description": "记录 AI Coding 工具、开发工作流与可运行原型的实践。"
   }
 ]

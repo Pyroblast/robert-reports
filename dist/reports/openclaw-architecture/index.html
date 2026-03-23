@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OpenClaw 技术架构解析 · Robert 的报告集合</title>
-  <meta name="description" content="拆解 OpenClaw 的核心架构、执行回路与值得借鉴的机制设计。">
+  <title>OpenClaw：一个 Agent 执行系统的结构拆解 · Robert 的报告集合</title>
+  <meta name="description" content="从任务理解、执行回路和失败恢复三个维度，拆解 OpenClaw 值得借鉴的系统设计。">
   <link rel="stylesheet" href="../../assets/site.css">
 </head>
-<body>
+<body class="">
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="../../">
         <span class="brand-mark">R</span>
         <span class="brand-copy">
           <strong>Robert 的报告集合</strong>
-          <span>关于 AI、产品与行业变化的持续研究。</span>
+          <span>把关于 AI、产品与工具的判断整理成可长期访问的公开页面。</span>
         </span>
       </a>
       <nav class="nav">
@@ -23,18 +23,26 @@
     </div>
   </header>
   <main class="shell">
-<article class="article-wrap">
-  <section class="article-shell">
-    <header class="article-head">
-      <div class="meta-row">
-        <span class="kicker">产品拆解</span>
-        <span class="meta-pill">Agent 与智能体</span>
-        <span class="meta-pill">2026年3月23日</span>
-        <span class="meta-pill">8 min</span>
+<nav class="doc-breadcrumbs">
+  <a href="../../">首页</a>
+  <span>/</span>
+  <a href="../../reports/">报告</a>
+  <span>/</span>
+  <a href="../../topics/agent/">Agent 与智能体</a>
+</nav>
+<article class="article-layout">
+  <section class="article-doc">
+    <header class="article-doc-head">
+      <div class="page-kicker">产品拆解</div>
+      <h1>OpenClaw：一个 Agent 执行系统的结构拆解</h1>
+      <p class="article-summary">从任务理解、执行回路和失败恢复三个维度，拆解 OpenClaw 值得借鉴的系统设计。</p>
+      <div class="property-grid">
+        <div class="property-item"><span>专题</span><strong>Agent 与智能体</strong></div>
+        <div class="property-item"><span>发布时间</span><strong>2026年3月23日</strong></div>
+        <div class="property-item"><span>最后更新</span><strong>2026年3月23日</strong></div>
+        <div class="property-item"><span>阅读时长</span><strong>8 min</strong></div>
       </div>
-      <h1>OpenClaw 技术架构解析</h1>
-      <p class="article-summary">拆解 OpenClaw 的核心架构、执行回路与值得借鉴的机制设计。</p>
-      <div class="meta-row"><span class="tag">Agent</span><span class="tag">OpenClaw</span><span class="tag">技术架构</span></div>
+      <div class="tag-row"><span class="tag">Agent</span><span class="tag">OpenClaw</span><span class="tag">技术架构</span></div>
     </header>
     <div class="article-body"><h2>为什么值得看</h2>
 <p>OpenClaw 的价值不只在于“能不能做任务”，而在于它把 <strong>规划、执行、环境反馈、纠错</strong> 做成了一个相对完整的运行闭环。对任何想做 Agent 产品的人来说，这类系统级设计比单点模型能力更值得研究。</p>
@@ -62,28 +70,32 @@
 <h2>结论</h2>
 <p>OpenClaw 值得借鉴的重点，不是某一个炫技功能，而是它试图把 Agent 做成一个 <strong>面向真实执行的系统工程</strong>。这对未来的 AI 产品设计非常重要。</p></div>
   </section>
-  <aside class="article-aside">
-    <section class="side-card">
-      <h4>报告信息</h4>
-      <ul>
-        <li>发布时间：2026年3月23日</li>
-        <li>最后更新：2026年3月23日</li>
-        <li>专题：Agent 与智能体</li>
-        <li>阅读时长：8 min</li>
+  <aside class="article-side">
+    <section class="meta-card">
+      <div class="meta-card-label">页面属性</div>
+      <ul class="meta-list">
+        <li><span>内容类型</span><strong>产品拆解</strong></li>
+        <li><span>所属专题</span><strong>Agent 与智能体</strong></li>
+        <li><span>发布时间</span><strong>2026年3月23日</strong></li>
+        <li><span>阅读时长</span><strong>8 min</strong></li>
       </ul>
     </section>
-    <section class="side-card">
-      <h4>延伸阅读</h4>
-      <ul>
+    <section class="meta-card">
+      <div class="meta-card-label">延伸阅读</div>
+      <ul class="related-list">
         <li>后续会继续补充。</li>
       </ul>
+      <a class="section-link" href="../../topics/agent/">查看同专题内容</a>
     </section>
   </aside>
 </article></main>
   <footer class="site-footer">
     <div class="shell site-footer-inner">
-      <div>Robert 的报告集合 · 关于 AI、产品与行业变化的持续研究。</div>
-      <div>内容以研究归档为主，当前版本为 MVP。</div>
+      <div class="site-footer-brand">
+        <strong>Robert 的报告集合</strong>
+        <span>把关于 AI、产品与工具的判断整理成可长期访问的公开页面。</span>
+      </div>
+      <div class="site-footer-note">单仓库整理内容，统一构建发布，保持稳定公开链接。</div>
     </div>
   </footer>
 </body>

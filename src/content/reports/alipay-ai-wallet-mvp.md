@@ -1,7 +1,7 @@
 ---
-title: "AI 支付宝：智能钱包 MVP 的三个核心能力"
+title: "AI 支付宝：智能钱包 MVP 的三个优先能力"
 slug: "alipay-ai-wallet-mvp"
-summary: "从钱包视角收敛 AI 支付宝的第一版能力，明确最值得先做的三件事。"
+summary: "从资产解释、账单洞察和支付动作三个层面，收敛智能钱包第一版最值得先做的能力。"
 publishedAt: "2026-03-23"
 updatedAt: "2026-03-23"
 tags: ["支付宝", "智能钱包", "MVP"]

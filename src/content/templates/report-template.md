@@ -1,7 +1,7 @@
 ---
 title: "这里填写报告标题"
 slug: "here-is-your-slug"
-summary: "用一句话概括这篇报告讲什么。"
+summary: "用一句话概括这篇报告的核心判断与价值。"
 publishedAt: "2026-03-23"
 updatedAt: "2026-03-23"
 tags: ["标签1", "标签2"]

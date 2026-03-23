@@ -1,7 +1,7 @@
 ---
-title: "OpenClaw 技术架构解析"
+title: "OpenClaw：一个 Agent 执行系统的结构拆解"
 slug: "openclaw-architecture"
-summary: "拆解 OpenClaw 的核心架构、执行回路与值得借鉴的机制设计。"
+summary: "从任务理解、执行回路和失败恢复三个维度，拆解 OpenClaw 值得借鉴的系统设计。"
 publishedAt: "2026-03-23"
 updatedAt: "2026-03-23"
 tags: ["Agent", "OpenClaw", "技术架构"]

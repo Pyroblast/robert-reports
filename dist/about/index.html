@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>关于 · Robert 的报告集合</title>
-  <meta name="description" content="一个聚焦 AI、产品策略与工具趋势的个人研究报告站。">
+  <meta name="description" content="一个以报告为主、以专题和归档为索引的个人研究工作台。">
   <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="">
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="../">
         <span class="brand-mark">R</span>
         <span class="brand-copy">
           <strong>Robert 的报告集合</strong>
-          <span>关于 AI、产品与行业变化的持续研究。</span>
+          <span>把关于 AI、产品与工具的判断整理成可长期访问的公开页面。</span>
         </span>
       </a>
       <nav class="nav">
@@ -23,31 +23,46 @@
     </div>
   </header>
   <main class="shell">
-<section class="page-head">
-  <div class="eyebrow">关于这个站</div>
-  <h1>一个为研究报告而设计的轻发布壳</h1>
-  <p>Robert 的报告集合 的目标不是做资讯门户，而是把关于 AI、产品与行业变化的判断，持续沉淀成一个结构清楚、链接稳定的公开研究站。</p>
+<section class="page-head page-head-wide">
+  <div class="page-kicker">关于这个站</div>
+  <h1>一个为持续发布研究内容准备的公开工作台。</h1>
+  <p>Robert 的报告集合 的目标不是追求信息流，而是用统一结构把研究内容沉淀成长期资产。</p>
 </section>
-<section class="about-grid">
-  <section>
-    <h3>站点在做什么</h3>
-    <p class="muted">这里收录的内容以 AI、产品策略、智能体、Fintech 与 AI Coding 工具相关研究为主。每篇报告都尽量用清晰结构表达问题、判断和结论。</p>
-    <p class="muted">当前版本采用单仓库结构：内容写入、统一构建、统一发布。这样可以避免反复新建项目，让研究真正沉淀成资产。</p>
-  </section>
-  <section>
-    <h3>当前规模</h3>
-    <div class="kpi-grid">
-      <div class="kpi"><strong>4</strong><span>报告数量</span></div>
-      <div class="kpi"><strong>4</strong><span>专题数量</span></div>
-      <div class="kpi"><strong>手动</strong><span>内容入库方式</span></div>
-      <div class="kpi"><strong>静态</strong><span>发布形态</span></div>
-    </div>
-  </section>
+<section class="info-grid">
+  <article class="info-card">
+    <div class="section-label">为什么做这个站</div>
+    <h2>把一次次单独发布，变成一次长期积累。</h2>
+    <p>这里的每一篇内容都会进入统一目录、专题和归档，而不是变成一个孤立的 HTML 文件。</p>
+  </article>
+  <article class="info-card">
+    <div class="section-label">当前结构</div>
+    <h2>固定仓库、统一模板、统一发布。</h2>
+    <p>内容从同一个仓库进入站点，样式、路径和信息结构保持一致，因此每次新增都只是在已有系统中补一条内容。</p>
+  </article>
+  <article class="info-card">
+    <div class="section-label">站点范围</div>
+    <h2>5 篇报告，4 个专题。</h2>
+    <p>当前内容主要覆盖 AI 产品、智能体、Fintech 与 AI Coding 工具，后续会继续沿着这些主线扩展。</p>
+  </article>
+</section>
+<section class="collection-board">
+  <div class="board-head">
+    <strong>当前工作流</strong>
+    <span>统一收录与发布</span>
+  </div>
+  <div class="process-list">
+    <article class="process-step"><strong>1. 新增内容</strong><span>在 <code>src/content/reports/</code> 中补一篇 Markdown 报告。</span></article>
+    <article class="process-step"><strong>2. 统一构建</strong><span>脚本自动生成首页、列表页、专题页、归档页和详情页。</span></article>
+    <article class="process-step"><strong>3. 统一发布</strong><span>推送整个仓库，就能得到一组稳定可访问的公开链接。</span></article>
+  </div>
 </section></main>
   <footer class="site-footer">
     <div class="shell site-footer-inner">
-      <div>Robert 的报告集合 · 关于 AI、产品与行业变化的持续研究。</div>
-      <div>内容以研究归档为主，当前版本为 MVP。</div>
+      <div class="site-footer-brand">
+        <strong>Robert 的报告集合</strong>
+        <span>把关于 AI、产品与工具的判断整理成可长期访问的公开页面。</span>
+      </div>
+      <div class="site-footer-note">单仓库整理内容，统一构建发布，保持稳定公开链接。</div>
     </div>
   </footer>
 </body>
